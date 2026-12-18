@@ -1,10 +1,10 @@
-<!-- phil-dev source-sha256=45baefdab42789f0bb0dc6c461531bc4023cb35f9229494f14fa03aed08f9c93 -->
+<!-- phil-dev source-sha256=3cfc177a111177d198cf4923d2fe1d84a3ab221a7a6fda2dd556fe5348eab97d -->
 # Installation
 
 ## Prérequis
 
 - PHP 8.5 ou une version plus récente, avec `ext-sodium` et `ext-mbstring`.
-- Symfony 8.2 ou une version plus récente : FrameworkBundle avec le composant Lock, et le composant Routing.
+- Symfony 8.2.2 ou une version plus récente : FrameworkBundle avec le composant Lock, et le composant Routing.
 
 Sur la console, aussi :
 
@@ -115,10 +115,10 @@ Les écrans dessinent leurs parties avec des recettes du kit PHIL UX, installée
 depuis `vendor/` :
 
 ```sh
-php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install card --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install card --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 Elles ont les noms, les props et les blocs du kit Shadcn du Toolkit : un site sur Tailwind les installe donc plutôt
