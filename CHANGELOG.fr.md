@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=be00703bc3b5c27fcf95b6bfa11caed66df2344f8a0e62b014dfaa0a30bc3329 -->
+<!-- phil-dev source-sha256=01cacaa06839f7fcacfb55aa1329f840d3dc3735a762a9b99cbaf19869c20e31 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/sites-console-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/monitoring-bundle` 0.5, la version mineure publiée le 2026-12-18, et
+  aucune plus ancienne.
+- Le noyau de test dessine avec le kit UX de sa propre copie de travail : il lisait d'abord celui du dépôt principal, si
+  bien que les tests lancés dans un worktree prouvaient une autre version du kit.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.1.4-alpha - 2026-12-18
 
