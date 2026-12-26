@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=01cacaa06839f7fcacfb55aa1329f840d3dc3735a762a9b99cbaf19869c20e31 -->
+<!-- phil-dev source-sha256=2548defa4a01f41d055651b10c8ef16543790f38d0326587bdeb1c13761e6fff -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/sites-console-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.6-alpha - 2026-12-26
+
+### Modifié
+
+- Les tableaux de la console écrivent de simples rangées et cellules, sans les classes `isTable…` que `phil/ux-css` 0.9
+  n'a plus.
+- Les dépendances de développement acceptent `phil/monitoring-bundle` 0.6, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.5.
 
 ## 0.1.5-alpha - 2026-12-22
 

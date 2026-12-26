@@ -6,6 +6,15 @@ All notable changes to `phil/sites-console-bundle` will be documented in this fi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.6-alpha - 2026-12-26
+
+### Changed
+
+- The tables of the console write plain rows and cells, without the classes `isTable…` that `phil/ux-css` 0.9 no longer
+  has.
+- The development requirements accept `phil/monitoring-bundle` 0.6, the minor version its main branch opens, as well as
+  0.5.
+
 ## 0.1.5-alpha - 2026-12-22
 
 ### Changed
